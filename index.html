@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Paulo Freitas">
+    <meta name="description" content="WDD 231 Course Home Page">
+    <title>WDD 231 - Home</title>
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik&display=swap" rel="stylesheet">
+    <script src="scripts/courses.js" defer></script>
+    <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/date.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="site-brand">
+            <img class="logo" src="images/logo.svg" alt="Site logo">
+            <span class="site-title">Paulo Freitas</span>
+        </div>
+        <button id="menuButton" aria-label="Open navigation menu">
+        </button>
+        <nav id="primaryNav">
+            <a href="index.html" class="active">Home</a>
+            <a href="#">Chamber Project</a>
+            <a href="#">Final Project</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Home</h1>
+
+        <section>
+            <h2>About Me</h2>
+            <p>Hello, my name is Paulo Freitas. I am a student in the WDD 231 course. I'm from Brazil and I'm passionate about web development.
+            I enjoy learning new technologies and improving my skills in creating engaging web experiences. On my free time, I like to explore new places, read books,
+            watch movies, and work on personal coding projects.
+            </p>
+        </section>
+
+        <section>
+            <h2>Student Photo</h2>
+            <img class="profile-photo" src="images/profile.webp" alt="Student Photo">
+        </section>
+
+        <section>
+            <h2>Web Certificate Courses</h2>
+            <div class="filters">
+                <button class="filter-button" data-filter="all">All</button>
+                <button class="filter-button" data-filter="cse">CSE</button>
+                <button class="filter-button" data-filter="wdd">WDD</button>
+            </div>
+            <div id="courses"></div>
+            <p id="credits"></p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="social">
+            <!-- icons later -->
+        </div>
+        <p>
+            &copy; <span id="year"></span> • Paulo Freitas • Brazil
+        </p>
+        <p id="lastModified"></p>
+    </footer>
+</body>
+</html>
